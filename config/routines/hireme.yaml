@@ -1,0 +1,37 @@
+# Allowed values are DEVELOPMENT and PRODUCTION.
+# Use DEVELOPMENT to overwrite the output folder RUN at each run. Use PRODUCTION to create a new folder MATCHING_ at each run
+ENV: "PRODUCTION"
+
+
+# Number of maximum threads to use for multithreading (steps: similarity, RAG, consensus).
+THREADS: 10
+
+
+# Admissible values are ADA and ONPREM.
+EMBEDDING_MODEL_NAME: "ADA"
+
+
+# Job positions to assess
+JOB_POSITION_CATALOG:
+    JR_TESTER: False
+    LEGAL_COUNSEL: False
+    SOFTWARE_ENGINEER: False
+    SR_FUNCTIONAL_ANALYST: True
+    ACCOUNTING_OFFICER: True
+
+
+# Job-requirement category to assess
+REQUIREMENT_TYPES:
+  required_competencies: True
+  required_responsibilities: True
+  required_experiences: True
+  required_education: False
+
+
+# Tasks of the pipeline hireme_main to execute
+TASKS:
+  DATASET_PREPARATION: True
+  MATCHING: True
+  STABILITY: True
+  RAG: True
+  CONSENSUS: True

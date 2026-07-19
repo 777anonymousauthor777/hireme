@@ -1,0 +1,42 @@
+##### Senior Functional Analyst – Data and Governance Areas ##### 
+
+
+Our firm is an international banking group, the leader in Italy, and among the top five groups in the Eurozone, with over 20 million clients both in Italy and abroad. Extremely innovative, it serves as a driver of sustainable and inclusive growth, making a tangible impact on society and showing a strong commitment to environmental protection.
+
+## Purpose and Activities ## 
+We are looking for professionals with IT expertise and specialization in topics related to accounting in the banking sector. Candidates must be capable of handling complexity with confidence while maintaining a problem-solving mindset. They should foster synergies and inclusivity within their work environment.
+
+As a Senior Functional Analyst, the selected candidate will gather, analyze, and translate business requirements in their domain into detailed technical and functional specifications. This will involve addressing the technical and technological components of the solutions.
+
+The candidate will be part of the Risk Management Unit within the Information Systems Division of the Group.
+
+## Key Responsibilities ## 
+- Analyze, design, and/or reengineer internal business processes, evaluating their feasibility, risks, and impact on existing IT solutions, or identifying new solutions.
+- Conduct business requirements analysis to support the development of new IT solutions or the enhancement of existing ones, maintaining close collaboration with the business owner.
+- Draft functional analysis documents in alignment with the stated requirements.
+- Verify and ensure the functional correctness of corporate IT processes and solutions.
+- Work closely with project teams, particularly IT development teams, to ensure that user needs are fully understood and accurately implemented.
+- Oversee the design, documentation, and coordination of IT solution testing, supporting users during testing and validating the end-to-end process.
+- Support the project lead through all phases of the software lifecycle, including reporting on work progress.
+
+
+## Required Experience ## 
+At least 5 years of experience in medium-to-high complexity IT projects, preferably in the banking, financial, or credit sector.
+
+## Qualifications and Skills ## 
+- Education: Bachelor’s or specialist degree in IT or scientific fields (mathematics, physics, computer engineering).
+- Languages: Proficient in English.
+- Technical Tools: Advanced knowledge of Office 365 tools.
+
+## Professional Expertise ## 
+- Proven experience as a functional analyst in highly complex projects.
+- In-depth understanding of IT project phases (business requirements analysis, functional analysis, etc.) and estimation methodologies.
+- Significant experience in IT projects involving major SQL and NoSQL databases.
+- Experience in IT projects leveraging Cloud environments.
+- Familiarity with Agile Scrum development methodologies.
+- Hands-on experience in projects using programming languages such as Python or R.
+- Experience with projects utilizing the SAS framework.
+
+## Preferred Knowledge ## 
+- Familiarity with banking information systems in general.
+- Expertise in information systems for Risk Management.

@@ -1,0 +1,45 @@
+##### Software Engineer – Data and Governance Areas #####
+
+Out firm is an international banking group, a leader in Italy and among the top 5 groups in the Eurozone, serving over 20 million customers in Italy and abroad. Extremely innovative, it is also a driver of sustainable and inclusive growth, with a tangible impact on society and a strong commitment to the environment.
+
+## Purpose and Activities ##
+
+We are looking for individuals with IT expertise and specialization in topics related to risk management in the banking sector, who can handle complexity with confidence while maintaining a challenge-driven approach to solving problems, fostering synergies, and promoting inclusivity.
+
+The selected candidate, in the role of SOFTWARE ENGINEER, will be responsible for designing and developing software applications and data components to support software systems, maximizing their quality and performance while adhering to defined technical and functional specifications. The candidate will work closely with the project and functional teams within the respective application domain, supporting them in selecting the best technological options to ensure efficiency and stability in the application areas.
+
+The specific context will be highly innovative, providing opportunities to work on cloud-native platforms, primarily using an Agile approach.
+
+Specifically, the candidate will be part of the IT Systems Department of the Group, within a unit focused on Risk Management.
+
+
+## Main Activities ##
+- Designing and developing software applications and their related databases
+- Managing relationships with other members of the internal and external development teams
+- Collaborating with the Project Manager to define project progress, address and resolve critical issues, and proactively identify and manage project risks
+- Ensuring alignment between development outcomes and company standards/regulations, with reference to areas such as privacy, change management, and data management/data quality best practices
+
+
+## Required Experience ##
+- 3-5 years of experience in medium/high-complexity IT projects, preferably in the banking, financial, or credit sectors
+
+
+## Required Qualifications, Skills, and Competencies ##
+- Bachelor’s or advanced degree in a computer science-related field (Computer Science, Mathematics, Physics, Computer Engineering)
+- Strong command of the English language
+- Excellent knowledge of Office 365 tools
+
+
+## Preferred Qualifications and Knowledge ##
+- Knowledge of banking IT systems in general
+- Knowledge of IT systems for Risk Management
+- Familiarity with major operating systems
+- Familiarity with primary SQL and NoSQL databases
+- Experience in projects utilizing at least one of the following DBMS: Google BigQuery, Teradata, PostgreSQL
+- Development experience with at least one of the following programming languages: Python, R, SAS
+- Preferred knowledge and experience in development with the following languages: Spark, PySpark, Julia, Rust
+- Knowledge/use of Google Cloud native tools (e.g., BigQuery, Looker)
+- Knowledge of data transformation (ETL) and data communication technologies
+- Knowledge of Java (Spring framework)
+- Knowledge of version control systems (e.g., Git)
+- Familiarity with Agile Scrum development methodology

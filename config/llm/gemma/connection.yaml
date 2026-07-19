@@ -1,0 +1,3 @@
+DISPATCHER_URL: "fake_url"
+API_KEY: 'EMPTY'
+MODEL: "gemma3:27b-it-q8_0"

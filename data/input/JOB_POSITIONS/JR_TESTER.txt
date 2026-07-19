@@ -1,0 +1,37 @@
+#### Junior Test & Release Manager in Data and Governance Areas #### 
+
+
+Our firm is an international banking group, a leader in Italy, and among the top 5 groups in the euro area, with over 20 million customers in Italy and abroad. Extremely innovative, it is also a driver of sustainable and inclusive growth, with a tangible impact on society and a strong commitment to the environment.
+
+## Purpose and Activities  ## 
+
+We are looking for individuals with IT skills and specialization in topics related to accounting in the banking sector. Candidates should be able to manage complexity with confidence and assurance while maintaining a challenge-oriented approach to problems, fostering synergies and inclusion.
+
+The selected candidate, as a Test and Release Manager, will contribute to the definition of the application release plan, verifying scheduling conflicts, optimizing the use of testing environments, ensuring compliance with standards and procedures related to change management, and managing IT risks and the processes that regulate these activities.
+Additionally, the candidate will oversee and manage testing activities within the relevant project scope for IT systems or customer usability requirements, ensuring adherence to company methodologies and standards, and managing resources in compliance with timelines, costs, and shared requirements.
+You will work within the Information Systems Directorate of the Group in the Risk Management area, designing and managing testing and quality assurance processes.
+
+## Main Responsibilities: ## 
+
+- Management of the design, preparation, and execution phases of technical and functional tests
+- Coordination of stakeholders involved in the User Acceptance Test phases
+- Collaboration with the Project Manager and the project team to define progress reports, identify and address critical issues, and proactively manage project risks
+
+## Required Experience: ## 
+
+At least 1-2 years of experience in medium/high-complexity IT projects, preferably in banking, financial, or credit sectors.
+
+## Required Skills: ## 
+- Bachelor's or specialized diploma in an IT-scientific field (Mathematics, Physics, Computer Engineering)
+- Good command of the English language
+- Excellent knowledge of Microsoft Office 365 tools
+
+## Preferred Qualifications: ## 
+- Knowledge of accounting systems in the banking, financial, or credit sectors
+- Familiarity with IT project phases (business requirements analysis, functional analysis, development, releases, testing)
+- Knowledge of Agile Scrum development methodologies
+- Experience as a Test Manager in medium/high-complexity projects
+- Ability to define, organize, and manage Quality Assurance processes
+- Knowledge of the version control system GIT
+- Experience with CI/CD DevOps processes and tools
+- Familiarity with ALM (Application Lifecycle Management) tools

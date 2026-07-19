@@ -1,0 +1,15 @@
+application:
+  name: "HIREME"
+
+description: |
+  This application compares a candidate profile with a job description 
+  to compute a matching score based on the skills, education, experience etc required for the job.
+
+short_description: |
+  HIREME helps HRs quickly find the best candidates for the open positions of the company. 🚀
+
+tags_metadata:
+  - name: "HIREME"
+    description: "endpoints to run the engine routines"
+  - name: "Internal"
+    description: "Reserved APIs"

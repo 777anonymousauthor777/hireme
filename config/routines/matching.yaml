@@ -1,0 +1,11 @@
+# Select which LLM to be run for matching phase.
+LLM_CATALOG:
+  GPT: True
+  GEMMA: False
+  LLAMA: True
+  MIXTRAL: True
+  QWEN: False
+
+# Number of repetition of the experiment.
+# Default value is 1. Higher number is useful to create repetitions and run stability tests.
+EXPERIMENTS: 3

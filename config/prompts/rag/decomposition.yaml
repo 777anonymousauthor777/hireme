@@ -1,0 +1,40 @@
+# the following prompt is appended to the original one.
+
+PROMPT: |
+  **CONTEXT**
+  You are tasked to decompose sentences which explain why a candidate for a job position has received a 
+  certain evaluation on a specific job requirement. 
+
+  **INSTRUCTIONS**
+  !!CRITICAL!!: 
+  Lists (or single values) of job skills can be decomposed but not re-elaborated.
+  Examples:
+    - input_sentence = 'MongoDB'  -----> expected claims: ['MongoDB']  
+    - input_sentence = 'Python and SQL' -----> expected claims: ['Python', 'SQL']
+    - input_sentence = 'Development tools: Git'  -----> expected claims: ['Development tools: Git']  
+    - input_sentence = 'software, dashboards, coding' -----> expected claims: ['software', 'dashboards', 'coding']
+  Negative Examples to avoid:
+    - input_sentence = 'MongoDB'  -----> undesired claims: ['MongoDB is no-sql database used for coding']
+    - input_sentence = 'Development tools: Git'  -----> undesired claims: ['Development', 'Git']  
+
+  !!CRITICAL!!: 
+  in case the sentence is self consistent do NOT decompose nor re-elaborate it, because it is sufficiently atomic. 
+  Examples:
+    - input_sentence = 'Senior PHP Developer in an American company for about 4 years' -----> expected claims: ['Senior PHP Developer in an American company for about 4 years'].
+    - input_sentence = 'Transferred to the microservice architecture using AWS.' -----> expected claims: ['Transferred to the microservice architecture using AWS.']
+  Negative Examples to avoid:        
+    - input_sentence = 'Senior PHP Developer in an American company for about 4 years' -----> undesired claims: ['Senior PHP Developer', 'worked in an American company for about 4 years'].
+
+  !!CRITICAL!!: 
+  in case the second part of the sentence is explaining/clarifying the first part, only consider the first part. 
+  Examples:
+    - input_sentence = 'The candidate has knowledge of python, which suggests ability in coding.' -----> expected claims: ['The candidate has knowledge of python']
+    - input_sentence = 'The candidate has extensive experience as a Full Stack Web Developer and Senior PHP Developer, which undoubtedly includes designing and developing software applications and their related databases.' -----> expected claims: ['The candidate has extensive experience as a Full Stack Web Developer', 'The candidate has extensive experience as a Senior PHP Developer']
+  Negative Examples to avoid:
+    - input_sentence = 'The candidate has knowledge of python, which suggests ability in coding.' -----> undesired claims: ['The candidate has knowledge of python', 'working in python suggests ability in coding']
+  
+  # ------------------------------------------------------------- #
+  
+  **TASK**
+  Considering the examples, the instructions and the context above, now perform the same decomposition with the following input:
+  

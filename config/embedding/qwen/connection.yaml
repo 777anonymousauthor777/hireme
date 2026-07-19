@@ -1,0 +1,3 @@
+DISPATCHER_URL: "fake_url"
+API_KEY: 'EMPTY'
+MODEL: "aroxima/gte-qwen2-1.5b-instruct:latest"

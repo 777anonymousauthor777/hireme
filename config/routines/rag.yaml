@@ -1,0 +1,15 @@
+# LLM model to be used for RAG purposes.
+# Allowed values are: GPT, LLAMA and GEMMA (this latter not working with current multithreading)
+LLM: LLAMA
+
+# Number of maximum threads to consider in multithreading. Allowed: up to 30. Advised: 20
+THREADS: 0
+
+GROUPS:
+  - ["MATCHING_LLM"]
+  - ["JOB_POSITION", "MATCHING_LLM"]
+  - ["REQUIREMENT_TYPE", "MATCHING_LLM"]
+
+SAVE_FORMAT:
+  JSON: True
+  CSV: True

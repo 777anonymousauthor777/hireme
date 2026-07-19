@@ -1,0 +1,18 @@
+# TODO: this file is currently without usage. Could be integrated in the generation of the gold-standard template in core/routines/gold_standard_generation.py
+
+METRICS:
+  - 'Evaluation Aspect': 'Pertinence to Job Requirements'
+    'Description': 'Does the pipelines focus on the key skills and qualifications required for the position?'
+    'Score Range': '1=VERY_POOR, 2=POOR, 3=GOOD, 4=EXCELLENT'
+  - 'Evaluation Aspect': 'Completeness'
+    'Description': 'Does the pipelines consider all relevant skills/competencies in relation to the job role, without omitting important details?'
+    'Score Range': '1=VERY_POOR, 2=POOR, 3=GOOD, 4=EXCELLENT'
+  - 'Evaluation Aspect': 'Justification & Reasoning'
+    'Description': 'Does the pipelines provide a clear and logical reasoning for the assigned propensity score?'
+    'Score Range': '1=VERY_POOR, 2=POOR, 3=GOOD, 4=EXCELLENT'
+  - 'Evaluation Aspect': 'Language Naturalness & Clarity'
+    'Description': 'Does the pipelines sound natural, professional, and grammatically correct?'
+    'Score Range': '1=VERY_POOR, 2=POOR, 3=GOOD, 4=EXCELLENT'
+  - 'Evaluation Aspect': 'Factuality (Resume Alignment)'
+    'Description': 'Is the pipelines factually correct and based on the actual content of the candidate’s resume?'
+    'Score Range': '1=VERY_POOR, 2=POOR, 3=GOOD, 4=EXCELLENT'

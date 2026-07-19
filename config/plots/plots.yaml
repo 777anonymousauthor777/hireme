@@ -1,0 +1,30 @@
+# type: confusion matrix
+ERRORS_CM:
+  figsize: (10, 10)
+  fontsize: 27
+  cmap: "Greens"
+  labelpad: 15
+  extension: ["png", "svg"]
+#  title: "Confusion Matrix"
+
+
+# type: barchart
+ERRORS_BARCHART:
+  figsize: (10, 10)
+  fontsize: 27
+  color: "orange"
+  labelpad: 15
+  extension: ["png", "svg"]
+#  title: "Frequency of Error Types"
+
+
+# type: upset plot
+ACCURACY_UPSET:
+  figsize: (20, 8.5)  # this parameter is not effective due to internal reasoning of the upset class
+  element_size: 26
+  fontsize: 12
+  facecolor: "orange"
+  other_dots_color: "grey"
+  labelpad: 15
+  extension: [ "png", "svg" ]
+#  title: "Accuracy of LLM Combinations"

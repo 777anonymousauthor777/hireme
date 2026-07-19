@@ -1,0 +1,3 @@
+DISPATCHER_URL: "fake_url"
+API_KEY: 'EMPTY'
+MODEL: "qwen2.5-coder:32b-instruct-q8_0"

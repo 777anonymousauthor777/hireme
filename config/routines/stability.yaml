@@ -1,0 +1,10 @@
+GROUPS:
+  - ["LLM"]
+  - ["JOB_POSITION"]
+  - ["CATEGORY"]
+  - ["JOB_POSITION", "LLM"]
+  - ["CATEGORY", "LLM"]
+
+SAVE_FORMAT:
+  JSON: True
+  CSV: True

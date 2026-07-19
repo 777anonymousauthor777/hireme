@@ -1,0 +1,8 @@
+GROUPS:
+  - ["JOB_POSITION"]
+  - ["REQUIREMENT_TYPE"]
+  - "OVERALL"
+
+SAVE_FORMAT:
+  JSON: True
+  CSV: True

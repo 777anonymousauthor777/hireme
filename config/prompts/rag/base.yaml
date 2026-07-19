@@ -1,0 +1,13 @@
+prompt_question: |
+  Your task is to evaluate the degree of alignment of the candidate with the job position requirement declared below.
+  You should report the information following the evaluation criteria provided below.
+  
+  ### requirement ###
+  {requirement}
+  
+  ### evaluation_json_model ###
+  {evaluation_json_model}
+
+prompt_resume: |
+  Candidate resume to consider:
+  {resume}

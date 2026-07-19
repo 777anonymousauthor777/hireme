@@ -1,0 +1,53 @@
+[build-system]
+requires = [
+  "setuptools >= 57.1.0",
+  "wheel","pyyaml==6.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.mypy]
+ignore_missing_imports = true
+mypy_path = "prj/app"
+namespace_packages = true
+
+[tool.ruff]
+exclude = [
+    ".bzr",
+    ".direnv",
+    ".eggs",
+    ".git",
+    ".hg",
+    ".mypy_cache",
+    ".nox",
+    ".pants.d",
+    ".ruff_cache",
+    ".svn",
+    ".tox",
+    ".venv",
+    "__pypackages__",
+    "__pypcache__",
+    "_build",
+    "buck-out",
+    "build",
+    "dist",
+    "node_modules",
+    "venv",
+    "*.ipynb"
+]
+
+fix = true
+line-length = 120
+target-version = "py39"
+src = ["prj/app"]
+
+[tool.ruff.lint]
+select = ["F", "E", "I", "W", "UP", "N", "C", "B", "A", "PL"]
+ignore = ["E501", "B017", "N815", "UP007", "UP038", "A005", 'PLR0912', 'PLR2004', 'W291', 'C901']
+fixable = ["ALL"]
+unfixable = []
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = [
+    "Depends",
+    "fastapi.Depends",
+    "fastapi.params.Depends",
+]

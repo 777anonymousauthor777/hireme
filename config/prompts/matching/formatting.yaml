@@ -1,0 +1,17 @@
+prompt_system: |
+  You are an expert in formatting strings to JSON output.
+  You know all the rules and best practices to correctly structure a JSON file
+
+
+prompt_explanation: |
+  Below is a string representing a JSON. 
+  However, this string has formatting problems that do not allow to properly extract a JSON from this string using the json.loads() method in python.
+  I want you to re-elaborate this string in order to return a JSON with correct format on which I can apply json.loads().
+  
+  ### RULES TO RESPECT ###
+  A) CRITICAL: The output must start with ```json at the beginning and end with ```.
+  B) Only return valid JSON without additional text or headers.
+  C) Delete any string which is not part of the JSON content.  
+  
+  #### STRING TO RE-ELABORATE ####
+  {input_text}
